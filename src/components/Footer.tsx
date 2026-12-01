@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ElementType, ReactNode } from "react";
-import { Phone, Mail, MapPin, MessageCircle, Instagram, Youtube, Facebook, Twitter, Linkedin } from "lucide-react";
+import { Phone, Mail, MapPin, MessageCircle, Instagram } from "lucide-react";
 
 const quickLinks = [
   { name: "Bridal Care Prep", href: "/treatments/bridal" },
@@ -10,14 +10,6 @@ const quickLinks = [
   { name: "Non Surgical Skin Tightening", href: "/treatments/non-surgical-skin-tightening" },
   { name: "Hydrafacial", href: "/treatments/hydrafacial" },
   { name: "Skin Treatments", href: "/treatments/skin" },
-];
-
-const socialLinks = [
-  { name: "Instagram", href: "https://instagram.com/drjaishreesharad", icon: Instagram },
-  { name: "YouTube", href: "https://youtube.com/@drjaishreesharad", icon: Youtube },
-  { name: "Facebook", href: "https://facebook.com/drjaishreesharad", icon: Facebook },
-  { name: "Twitter", href: "https://twitter.com/drjaishreesharad", icon: Twitter },
-  { name: "LinkedIn", href: "https://linkedin.com/in/drjaishreesharad", icon: Linkedin },
 ];
 
 function ContactRow({
@@ -154,26 +146,9 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Social Links */}
+          {/* Contact CTA */}
           <div>
-            <h4 className="font-display font-semibold text-gray-800 mb-4">Follow Us</h4>
-            <div className="mb-6">
-              <p className="text-sm text-gray-600 mb-3">Follow us on social media</p>
-              <div className="flex space-x-3">
-                {socialLinks.map((social) => (
-                  <a
-                    key={social.name}
-                    href={social.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center text-gray-600 hover:bg-pastel-pink hover:text-white transition-all duration-200"
-                    aria-label={social.name}
-                  >
-                    <social.icon className="w-5 h-5" />
-                  </a>
-                ))}
-              </div>
-            </div>
+            <h4 className="font-display font-semibold text-gray-800 mb-4">Get in Touch</h4>
             <a
               href="https://wa.me/919769691957?text=Hi%20Dr.%20Jaishree,%20I%20would%20like%20to%20book%20a%20consultation"
               target="_blank"
