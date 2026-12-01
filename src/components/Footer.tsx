@@ -100,7 +100,7 @@ export default function Footer() {
                   <p className="text-xs text-gray-500 leading-snug">601-604, Prabhat Chambers, S V Road, Khar (West), Mumbai 400 052</p>
                   <ContactRow icon={Phone} href="tel:+912241819000">022-41819000 (Landline)</ContactRow>
                   <ContactRow icon={Phone} href="https://wa.me/919223219419" external>+91 92 2321 9419 (Mobile/WhatsApp)</ContactRow>
-                  <ContactRow icon={Mail} href="mailto:skinfinitikhar@gmail.com">skinfinitikhar@gmail.com</ContactRow>
+                  <ContactRow icon={Mail} href="mailto:thejaishreesharadclinic@gmail.com">thejaishreesharadclinic@gmail.com</ContactRow>
                 </div>
               </div>
 
@@ -112,7 +112,7 @@ export default function Footer() {
                   <p className="text-xs text-gray-500 leading-snug">105, Satra Plaza, Palm Beach Road, above HDFC Bank, Vashi, Navi Mumbai, Thane, Maharashtra, 400703</p>
                   <ContactRow icon={Phone} href="tel:+912242832000">022-42832000 (Landline)</ContactRow>
                   <ContactRow icon={Phone} href="https://wa.me/919769691957" external>+91 97 6969 1957 (Mobile/WhatsApp)</ContactRow>
-                  <ContactRow icon={Mail} href="mailto:skinfinitivashi@gmail.com">skinfinitivashi@gmail.com</ContactRow>
+                  <ContactRow icon={Mail} href="mailto:thejaishreesharadclinic@gmail.com">thejaishreesharadclinic@gmail.com</ContactRow>
                 </div>
               </div>
 

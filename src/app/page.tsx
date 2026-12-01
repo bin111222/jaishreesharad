@@ -220,30 +220,18 @@ const heroSlideshow = [
   {
     id: 1,
     image: "https://ik.imagekit.io/jaishreeskinfinitii/websiteimages/jaishree/%201.webp",
-    testimonial: "Dr. Jaishree is a pioneer in the field of aesthetic dermatology, her expertise and dedication to patient care are truly remarkable.",
-    author: "Amitabh Bachchan",
-    rating: "5"
   },
   {
     id: 2,
     image: "https://ik.imagekit.io/jaishreeskinfinitii/websiteimages/jaishree/8.webp",
-    testimonial: "I had pimples and scars on my face all my life and I struggled with them. Then I met Dr J and she did her magic. Now I smile and have dimples instead of pimples. I also have the pleasure of knowing this beautiful being personally",
-    author: "Amit Sadh",
-    rating: "5"
   },
   {
     id: 3,
     image: "https://ik.imagekit.io/jaishreeskinfinitii/websiteimages/jaishree/3.webp",
-    testimonial: "Dr. Jaishree understands beauty and science in equal measure. Her treatments are transformative.",
-    author: "Neha Dhupia",
-    rating: "5"
   },
   {
     id: 4,
     image: "https://ik.imagekit.io/jaishreeskinfinitii/websiteimages/media/appearance2.webp",
-    testimonial: "I get dark circles when I don’t sleep . . . I get sunburnt and my skin peels when I spend the day on the beach . . . I break out into pimples and acne when I’m stressed . . . But as a film star, I’ve gotta always look like I’ve walked out of a magazine cover! That’s when I realized great skin doesn’t happen by chance, it happens by appointment . . . Dr Jaishree is my one-stop shop. Forget the camera, she’s the reason I look into the mirror!",
-    author: "Ranbir Kapoor",
-    rating: "5"
   }
 ];
 
@@ -372,25 +360,6 @@ export default function HomePage() {
               </motion.div>
 
               {/* Trust Indicators */}
-              <motion.div
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.4, delay: 0.6 }}
-                className="flex items-center space-x-6 pt-8"
-              >
-                <div className="flex items-center space-x-2">
-                  <div className="w-8 h-8 bg-pastel-green rounded-full flex items-center justify-center">
-                    <Star className="w-4 h-4 text-white" />
-                  </div>
-                  <span className="text-sm text-gray-600">Celebrity Trusted</span>
-                </div>
-                <div className="flex items-center space-x-2">
-                  <div className="w-8 h-8 bg-pastel-pink rounded-full flex items-center justify-center">
-                    <Award className="w-4 h-4 text-white" />
-                  </div>
-                  <span className="text-sm text-gray-600">Award Winning</span>
-                </div>
-              </motion.div>
             </motion.div>
 
             {/* Right Content - Hero Image Slideshow */}
@@ -459,25 +428,6 @@ export default function HomePage() {
                     ))}
                   </div>
                 </div>
-
-                {/* Floating Testimonial Card */}
-                <motion.div
-                  key={currentSlide}
-                  initial={{ opacity: 0, scale: 0.9, y: 10 }}
-                  animate={{ opacity: 1, scale: 1, y: 0 }}
-                  transition={{ duration: 0.4 }}
-                  className="absolute -bottom-6 -left-6 bg-white rounded-2xl p-4 shadow-xl border border-gray-100 max-w-xs z-10 hidden sm:block"
-                >
-                  <div className="flex items-start space-x-3">
-                    <div className="w-10 h-10 bg-gradient-to-br from-pastel-pink to-pink-100 rounded-full flex items-center justify-center flex-shrink-0">
-                      <Star className="w-5 h-5 text-white" />
-                    </div>
-                    <div>
-                      <p className="text-sm text-gray-700 font-medium line-clamp-3">"{heroSlideshow[currentSlide].testimonial}"</p>
-                      <p className="text-xs text-gray-500 mt-1">- {heroSlideshow[currentSlide].author}</p>
-                    </div>
-                  </div>
-                </motion.div>
 
               </div>
             </motion.div>

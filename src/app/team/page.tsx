@@ -2,57 +2,18 @@
 
 import Layout from "@/components/Layout";
 import { motion } from "framer-motion";
-import { Users, Award, Heart, Star, GraduationCap, Activity } from "lucide-react";
+import { Users, Award, Heart, Star } from "lucide-react";
 
-const teamMembers = [
-  {
-    name: "Dr. Jaishree Sharad",
-    role: "Founder & Medical Director",
-    credentials: "MBBS, DDV, IFAAD, International Society for Dermatologic and Aesthetic Surgery, Fellowship in Cosmetic Dermatology (USA), Fellowship in Lasers (Bangkok)",
-    expertise: "Cosmetic Dermatology, Anti-aging, Aesthetic Dermatology",
-    experience: "26 years",
-    branch: "Khar and Vashi Branch",
-    image: "https://ik.imagekit.io/jaishreeskinfinitii/websiteimages/team/jaishree.webp",
-    description: "Internationally renowned cosmetic dermatologist of India with international training and recognition. Board Member of ISDS, International Mentor for ASDS, and author of four bestselling books."
-  },
-  {
-    name: "Dr. Saujanya Sagar",
-    role: "Associate Dermatologist",
-    credentials: "MBBS, MD (Dermatology)",
-    expertise: "Aesthetic Procedures, Patient Care",
-    experience: "7+ years",
-    branch: "Vashi Branch",
-    image: "https://ik.imagekit.io/jaishreeskinfinitii/websiteimages/team/saujanya.webp",
-    description: "Dr. Saujanya leads the Vashi branch with expertise in aesthetic procedures and is committed to delivering exceptional patient care."
-  },
-  {
-    name: "Dr. Drishti Rajdeh",
-    role: "Assistant Dermatologist",
-    credentials: "MBBS, MD (Dermatology)",
-    expertise: "Aesthetic Procedures, Patient Care",
-    branch: "Khar Branch",
-    image: "https://ik.imagekit.io/jaishreeskinfinitii/websiteimages/team/drishti.webp",
-    description: "Dr. Rajdeh brings extensive experience in dermatology and is known for her meticulous approach to patient care and treatment planning."
-  },
-  {
-    name: "Dr. Chethan Shetty",
-    role: "Assistant Dermatologist",
-    credentials: "MBBS, MD (Dermatology)",
-    expertise: "Clinical Dermatology, Skin Analysis",
-    branch: "Khar Branch and KEM Hospital",
-    image: "https://ik.imagekit.io/jaishreeskinfinitii/websiteimages/staff/5.webp",
-    description: "Dr. Shetty specializes in clinical dermatology and provides comprehensive skin analysis and treatment recommendations for patients."
-  },
-  {
-    name: "Dr. Janhvi Patel",
-    role: "Assistant Dermatologist",
-    credentials: "MBBS, MD (Dermatology)",
-    expertise: "Aesthetic Dermatology",
-    branch: "Khar Branch",
-    image: "",
-    description: "Joining the team on January 1st to provide expert dermatological care and aesthetic treatments."
-  }
-];
+const founder = {
+  name: "Dr. Jaishree Sharad",
+  role: "Founder & Medical Director",
+  credentials: "MBBS, DDV, IFAAD, International Society for Dermatologic and Aesthetic Surgery, Fellowship in Cosmetic Dermatology (USA), Fellowship in Lasers (Bangkok)",
+  expertise: "Cosmetic Dermatology, Anti-aging, Aesthetic Dermatology",
+  experience: "26 years",
+  branch: "Khar and Vashi Branch",
+  image: "https://ik.imagekit.io/jaishreeskinfinitii/websiteimages/team/jaishree.webp",
+  description: "Internationally renowned cosmetic dermatologist of India with international training and recognition. Board Member of ISDS, International Mentor for ASDS, and author of four bestselling books."
+};
 
 const supportStaff = [
   {
@@ -94,8 +55,8 @@ const clinicValues = [
   },
   {
     icon: Users,
-    title: "Multidisciplinary Team",
-    description: "Collaborative approach ensuring comprehensive care and optimal results."
+    title: "Dedicated Support",
+    description: "Therapists and clinic staff working alongside Dr. Jaishree for consistent, careful care."
   },
   {
     icon: Star,
@@ -119,24 +80,16 @@ export default function TeamPage() {
             className="text-center space-y-6"
           >
             <h1 className="font-display text-4xl md:text-6xl font-bold text-white">
-              Team The Jaishree Sharad Clinic
+              The Jaishree Sharad Clinic Team
             </h1>
             <p className="text-xl md:text-2xl text-gray-200 max-w-4xl mx-auto leading-relaxed">
-              A multidisciplinary team of dermatologists, aesthetic physicians, therapists, and nurses 
-              supporting Dr. Jaishree to deliver premium care.
+              Led by Dr. Jaishree Sharad, with therapists who support every treatment at the Khar and Vashi clinics.
             </p>
-            <div className="flex items-center justify-center space-x-4 text-gray-200">
-              <Users className="w-6 h-6" />
-              <span className="text-lg">Expert Team</span>
-              <span>•</span>
-              <Award className="w-6 h-6" />
-              <span className="text-lg">Premium Care</span>
-            </div>
           </motion.div>
         </div>
       </section>
 
-      {/* Core Team */}
+      {/* Founder & Medical Director */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -147,86 +100,63 @@ export default function TeamPage() {
           >
             <div className="text-center">
               <h2 className="font-display text-3xl md:text-4xl font-bold text-gray-800 mb-4">
-                Our Medical Team
+                Founder & Medical Director
               </h2>
               <p className="text-xl text-gray-600">
-                Experienced professionals dedicated to your skin health
+                The clinical care at both clinics is led by Dr. Jaishree Sharad
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {teamMembers.map((member, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, y: 30 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ delay: index * 0.2, duration: 0.6 }}
-                  className="bg-white rounded-3xl p-6 hover:shadow-xl transition-all duration-300 border border-gray-100 hover:border-pastel-pink/20 group"
-                >
-                  {/* Large Image Section */}
-                  <div className="relative mb-6">
-                    <div className="w-full h-64 bg-gradient-to-br from-pastel-pink/10 to-pastel-green/10 rounded-2xl overflow-hidden">
-                      <img 
-                        src={member.image}
-                        alt={member.name}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                        onError={(e) => {
-                          e.currentTarget.style.display = 'none';
-                          e.currentTarget.parentElement!.innerHTML = `
-                            <div class="w-full h-full bg-gradient-to-br from-pastel-pink/20 to-pastel-green/20 flex items-center justify-center">
-                              <div class="text-center">
-                                <div class="w-16 h-16 bg-pastel-pink rounded-full flex items-center justify-center mx-auto mb-3">
-                                  <span class="text-white text-lg font-bold">${member.name.split(' ').map(n => n[0]).join('')}</span>
-                                </div>
-                                <span class="text-gray-600 text-sm font-medium">Professional Photo</span>
-                              </div>
-                            </div>
-                          `;
-                        }}
-                      />
+            <div className="max-w-md mx-auto">
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6 }}
+                className="bg-white rounded-3xl p-6 hover:shadow-xl transition-all duration-300 border border-gray-100 hover:border-pastel-pink/20 group"
+              >
+                <div className="relative mb-6">
+                  <div className="w-full h-64 bg-gradient-to-br from-pastel-pink/10 to-pastel-green/10 rounded-2xl overflow-hidden">
+                    <img 
+                      src={founder.image}
+                      alt={founder.name}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                  </div>
+                  <div className="absolute top-4 right-4">
+                    <span className="bg-white/90 backdrop-blur-sm text-blue-600 text-xs font-semibold px-3 py-1 rounded-full border border-blue-200">
+                      {founder.branch}
+                    </span>
+                  </div>
+                </div>
+
+                <div className="space-y-4">
+                  <div className="text-center">
+                    <h3 className="text-xl font-bold text-gray-800 mb-1">{founder.name}</h3>
+                    <p className="text-pastel-pink font-semibold text-sm">{founder.role}</p>
+                  </div>
+
+                  <div className="space-y-3 text-sm">
+                    <div className="bg-gray-50 rounded-xl p-3">
+                      <p className="text-gray-600 mb-1"><strong className="text-gray-800">Credentials:</strong></p>
+                      <p className="text-gray-700 text-xs leading-relaxed">{founder.credentials}</p>
                     </div>
-                    {/* Branch Badge */}
-                    <div className="absolute top-4 right-4">
-                      <span className="bg-white/90 backdrop-blur-sm text-blue-600 text-xs font-semibold px-3 py-1 rounded-full border border-blue-200">
-                        {member.branch}
-                      </span>
+                    
+                    <div className="bg-gray-50 rounded-xl p-3">
+                      <p className="text-gray-600 mb-1"><strong className="text-gray-800">Expertise:</strong></p>
+                      <p className="text-gray-700 text-xs">{founder.expertise}</p>
+                    </div>
+
+                    <div className="bg-gradient-to-r from-pastel-pink/10 to-pastel-green/10 rounded-xl p-3">
+                      <p className="text-gray-600 mb-1"><strong className="text-gray-800">Experience:</strong></p>
+                      <p className="text-gray-700 text-xs font-semibold">{founder.experience}</p>
                     </div>
                   </div>
 
-                  {/* Content Section */}
-                  <div className="space-y-4">
-                    <div className="text-center">
-                      <h3 className="text-xl font-bold text-gray-800 mb-1">{member.name}</h3>
-                      <p className="text-pastel-pink font-semibold text-sm">{member.role}</p>
-                    </div>
-
-                    <div className="space-y-3 text-sm">
-                      {member.credentials && (
-                        <div className="bg-gray-50 rounded-xl p-3">
-                          <p className="text-gray-600 mb-1"><strong className="text-gray-800">Credentials:</strong></p>
-                          <p className="text-gray-700 text-xs leading-relaxed">{member.credentials}</p>
-                        </div>
-                      )}
-                      
-                      <div className="bg-gray-50 rounded-xl p-3">
-                        <p className="text-gray-600 mb-1"><strong className="text-gray-800">Expertise:</strong></p>
-                        <p className="text-gray-700 text-xs">{member.expertise}</p>
-                      </div>
-
-                      {member.experience && (
-                        <div className="bg-gradient-to-r from-pastel-pink/10 to-pastel-green/10 rounded-xl p-3">
-                          <p className="text-gray-600 mb-1"><strong className="text-gray-800">Experience:</strong></p>
-                          <p className="text-gray-700 text-xs font-semibold">{member.experience}</p>
-                        </div>
-                      )}
-                    </div>
-
-                    <div className="pt-2">
-                      <p className="text-gray-600 text-sm leading-relaxed text-center">{member.description}</p>
-                    </div>
+                  <div className="pt-2">
+                    <p className="text-gray-600 text-sm leading-relaxed text-center">{founder.description}</p>
                   </div>
-                </motion.div>
-              ))}
+                </div>
+              </motion.div>
             </div>
             
             {/* Additional Team Images */}
@@ -423,7 +353,7 @@ export default function TeamPage() {
             </h2>
             
             <p className="text-xl text-gray-600">
-              Meet our team and discover why The Jaishree Sharad Clinic is trusted by celebrities and patients worldwide.
+              Book a consultation with Dr. Jaishree Sharad and experience care shaped by 26 years of aesthetic dermatology.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
